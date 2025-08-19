@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">RentRoom</string>
+    <string name="message_not_account">Bạn không có tài khoản? <![CDATA[<font color="#026DAE"><u>Đăng ký ngay</u></font>]]></string>
+    <string name="msg_search_home">Tìm căn hộ, biệt thự</string>
+    <string name="label_addition_hour">extra hour(s)</string>
+    <string name="label_all">All</string>
+    <string name="label_all_booking_type">All booking types</string>
+    <string name="label_daily">Daily</string>
+    <string name="label_first_hour">first hour(s)</string>
+    <string name="label_hot">Hot</string>
+    <string name="label_hourly">Hourly</string>
+    <string name="label_how_about_a_hotel_tour">Đặt phòng linh hoạt, giá tốt nhất.</string>
+    <string name="label_last_area">Last area</string>
+    <string name="label_near_me">Near me</string>
+    <string name="label_near_you">Near you</string>
+    <string name="label_new">New</string>
+    <string name="label_overnight">Overnight</string>
+    <string name="label_recent_booking">- Recent booking</string>
+    <string name="label_recent_searches">Recent Searches</string>
+    <string name="label_sign_in">Sign in</string>
+    <string name="label_sign_in_and_booking_now">Sign in</string>
+    <string name="label_stamp">Stamp</string>
+    <string name="label_view_all">View all</string>
+    <string name="label_view_map">View map</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="canho">Căn hộ</string>
+    <string name="bietthu">Biệt thự</string>
+    <string name="receive_gift">Nhận quà ngay</string>
+    <string name="invite_friend">Mời bạn bè nhận quà siêu chất cùng RentRoom</string>
+    <string name="receive_gift_30">Nhận quà tới 30k</string>
+    <string name="kham_pha">Khám phá thêm</string>
+
+    <string-array name="day_array">
+        <item>1 ngày</item>
+        <item>2 ngày</item>
+        <item>3 ngày</item>
+        <item>4 ngày</item>
+    </string-array>
+    <string-array name="type">
+        <item>Giá sốc</item>
+        <item>Ưu đãi</item>
+        <item>Gợi ý</item>
+    </string-array>
+    <string-array name="typeRoom">
+        <item>Căn hộ</item>
+        <item>Biệt thự</item>
+    </string-array>
+    <string name="title_tab_start_date">Ngày nhận phòng</string>
+    <string name="ttile_tab_end_date">Ngày trả phòng</string>
+    <string name="but_ok">OK</string>
+    <string name="but_cancel">CANCEL</string>
+</resources>

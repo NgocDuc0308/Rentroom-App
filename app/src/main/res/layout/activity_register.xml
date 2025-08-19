@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Register.RegisterActivity">
+
+    <include
+        android:id="@+id/toolbar"
+        layout="@layout/layout_toolbar_active"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/welcomeText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/toolbar"
+        android:layout_marginStart="@dimen/size_20dp"
+        android:layout_marginTop="@dimen/size_10dp"
+        android:text="RentRoom xin chào!"
+        android:textSize="24dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/descriptionText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/welcomeText"
+        android:layout_marginStart="15sp"
+        android:layout_marginTop="8dp"
+        android:text="Đăng ký để nhận ngay các ưu đãi độc quyền cho thành viên"
+        android:textSize="16sp" />
+
+    <LinearLayout
+        android:id="@+id/lnPhone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/descriptionText"
+        android:layout_marginTop="@dimen/size_20dp"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/size_20dp"
+        android:paddingEnd="@dimen/size_20dp">
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/phoneNumberInput"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/size_20dp"
+            android:padding="@dimen/size_0dp"
+            android:textColorHint="@color/black"
+            app:boxCornerRadiusBottomEnd="@dimen/size_10dp"
+            app:boxCornerRadiusBottomStart="@dimen/size_10dp"
+            app:boxCornerRadiusTopEnd="@dimen/size_10dp"
+            app:boxCornerRadiusTopStart="@dimen/size_10dp"
+            app:boxStrokeColor="@color/black"
+            app:boxStrokeWidth="2.5dp"
+            app:hintTextColor="@color/black">
+
+            <AutoCompleteTextView
+                android:id="@+id/auto"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/size_40dp"
+                android:clickable="true"
+                android:drawableEnd="@drawable/arrowdownphone"
+                android:focusable="false"
+                android:focusableInTouchMode="false"
+                android:inputType="none"
+                android:padding="@dimen/size_0dp"
+                android:paddingStart="@dimen/size_10dp"
+                android:paddingEnd="@dimen/size_20dp"
+                android:paddingRight="@dimen/size_20dp"
+                android:textColor="@color/black"
+                android:textSize="@dimen/size_14dp" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/outlinedTextPhone"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Số điện thoại"
+            android:padding="@dimen/size_0dp"
+            android:textColorHint="@color/black"
+            app:boxCornerRadiusBottomEnd="@dimen/size_10dp"
+            app:boxCornerRadiusBottomStart="@dimen/size_10dp"
+            app:boxCornerRadiusTopEnd="@dimen/size_10dp"
+            app:boxCornerRadiusTopStart="@dimen/size_10dp"
+            app:boxStrokeColor="@color/black"
+            app:boxStrokeWidth="2.5dp"
+            app:boxStrokeWidthFocused="2.5dp"
+            app:endIconMode="clear_text"
+            app:hintTextColor="@color/black"
+            app:startIconCheckable="true">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editTextPhone"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/size_40dp"
+                android:cursorVisible="true"
+                android:inputType="number"
+                android:maxLength="11"
+                android:padding="@dimen/size_0dp"
+                android:paddingStart="@dimen/size_20dp"
+                android:paddingEnd="@dimen/size_20dp"
+                android:textColor="@color/black"
+                android:textSize="@dimen/size_14dp" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+
+    </LinearLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/mail"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/lnPhone"
+        android:layout_marginStart="@dimen/size_20dp"
+        android:layout_marginTop="@dimen/size_10dp"
+        android:layout_marginEnd="@dimen/size_20dp"
+        android:hint="Email của bạn"
+        android:padding="@dimen/size_0dp"
+        android:textColorHint="@color/black"
+        app:boxCornerRadiusBottomEnd="@dimen/size_10dp"
+        app:boxCornerRadiusBottomStart="@dimen/size_10dp"
+        app:boxCornerRadiusTopEnd="@dimen/size_10dp"
+        app:boxCornerRadiusTopStart="@dimen/size_10dp"
+        app:boxStrokeColor="@color/black"
+        app:boxStrokeWidth="2.5dp"
+        app:boxStrokeWidthFocused="2.5dp"
+        app:endIconMode="clear_text"
+        app:hintTextColor="@color/black"
+        app:startIconCheckable="true">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/tvEmail"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/size_40dp"
+            android:cursorVisible="true"
+            android:padding="@dimen/size_0dp"
+            android:paddingStart="@dimen/size_20dp"
+            android:paddingEnd="@dimen/size_20dp"
+            android:textColor="@color/black"
+            android:textSize="@dimen/size_14dp" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/yourName"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/mail"
+        android:layout_marginStart="@dimen/size_20dp"
+        android:layout_marginTop="@dimen/size_10dp"
+        android:layout_marginEnd="@dimen/size_20dp"
+        android:hint="Tên của bạn"
+        android:padding="@dimen/size_0dp"
+        android:textColorHint="@color/black"
+        app:boxCornerRadiusBottomEnd="@dimen/size_10dp"
+        app:boxCornerRadiusBottomStart="@dimen/size_10dp"
+        app:boxCornerRadiusTopEnd="@dimen/size_10dp"
+        app:boxCornerRadiusTopStart="@dimen/size_10dp"
+        app:boxStrokeColor="@color/black"
+        app:boxStrokeWidth="2.5dp"
+        app:boxStrokeWidthFocused="2.5dp"
+        app:endIconMode="clear_text"
+
+        app:hintTextColor="@color/black"
+        app:startIconCheckable="true">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/tvYourName"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/size_40dp"
+            android:cursorVisible="true"
+
+            android:padding="@dimen/size_0dp"
+            android:paddingStart="@dimen/size_20dp"
+            android:paddingEnd="@dimen/size_20dp"
+            android:textColor="@color/black"
+            android:textSize="@dimen/size_14dp" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/maGt"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/yourName"
+        android:layout_marginStart="@dimen/size_20dp"
+        android:layout_marginTop="@dimen/size_10dp"
+        android:layout_marginEnd="@dimen/size_20dp"
+        android:hint="Mã giới thiệu (Nếu có)"
+        android:padding="@dimen/size_0dp"
+        android:textColorHint="@color/black"
+        app:boxCornerRadiusBottomEnd="@dimen/size_10dp"
+        app:boxCornerRadiusBottomStart="@dimen/size_10dp"
+        app:boxCornerRadiusTopEnd="@dimen/size_10dp"
+        app:boxCornerRadiusTopStart="@dimen/size_10dp"
+        app:boxStrokeColor="@color/black"
+        app:boxStrokeWidth="2.5dp"
+        app:boxStrokeWidthFocused="2.5dp"
+
+        app:endIconMode="clear_text"
+        app:hintTextColor="@color/black"
+        app:startIconCheckable="true">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/mGt"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/size_40dp"
+            android:cursorVisible="true"
+            android:inputType="number"
+            android:maxLength="11"
+            android:padding="@dimen/size_0dp"
+            android:paddingStart="@dimen/size_20dp"
+            android:paddingEnd="@dimen/size_20dp"
+            android:textColor="@color/black"
+            android:textSize="@dimen/size_14dp" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tvPassword"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/maGt"
+        android:layout_marginStart="@dimen/size_20dp"
+        android:layout_marginTop="@dimen/size_10dp"
+        android:layout_marginEnd="@dimen/size_20dp"
+        android:hint="Mật khẩu"
+        android:padding="@dimen/size_0dp"
+        android:textColorHint="@color/black"
+        app:boxCornerRadiusBottomEnd="@dimen/size_10dp"
+        app:boxCornerRadiusBottomStart="@dimen/size_10dp"
+        app:boxCornerRadiusTopEnd="@dimen/size_10dp"
+        app:boxCornerRadiusTopStart="@dimen/size_10dp"
+        app:boxStrokeColor="@color/black"
+        app:boxStrokeWidth="2.5dp"
+        app:boxStrokeWidthFocused="2.5dp"
+        app:hintTextColor="@color/black"
+        app:passwordToggleEnabled="true"
+        app:passwordToggleTint="@color/black"
+        app:startIconCheckable="true">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/editPassword"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/size_40dp"
+            android:cursorVisible="true"
+            android:inputType="textPassword"
+            android:maxLength="11"
+            android:padding="@dimen/size_0dp"
+            android:paddingStart="@dimen/size_20dp"
+            android:paddingEnd="@dimen/size_20dp"
+            android:textColor="@color/black"
+            android:textSize="@dimen/size_14dp" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <TextView
+        android:id="@+id/tvTerm"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvPassword"
+        android:layout_marginStart="@dimen/size_20dp"
+        android:layout_marginTop="@dimen/size_20dp"
+        android:layout_marginEnd="@dimen/size_20dp"
+        android:text="Bằng việc đăng ký tài khoản, tôi đồng ý với Điều khoản và Chính sách bảo mật của RentRoom"
+        android:textSize="@dimen/radius_size_item_12dp" />
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/size_40dp"
+        android:layout_below="@id/tvTerm"
+        android:layout_marginStart="@dimen/size_20dp"
+        android:layout_marginTop="@dimen/size_20dp"
+        android:layout_marginEnd="@dimen/size_20dp"
+        android:backgroundTint="@color/gray_08"
+        app:cardCornerRadius="@dimen/size_10dp">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/registerButton"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#00000000"
+            android:text="Tiếp tục"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+    </androidx.cardview.widget.CardView>
+
+
+</RelativeLayout>

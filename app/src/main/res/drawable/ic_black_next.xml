@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="12dp"
+    android:width="7dp"
+    android:autoMirrored="true"
+    android:viewportWidth="7"
+    android:viewportHeight="12">
+    <path
+        android:fillColor="@color/black"
+        android:pathData="M6.148,5.572l-5.158,-5.395c-0.226,-0.236 -0.593,-0.236 -0.82,-0 -0.226,0.236 -0.226,0.62 -0,0.856L4.92,6l-4.75,4.966c-0.226,0.236 -0.226,0.62 -0,0.857 0.227,0.236 0.594,0.236 0.82,-0L6.15,6.428c0.223,-0.233 0.223,-0.623 -0,-0.856z"
+        android:fillType="nonZero"/>
+</vector>

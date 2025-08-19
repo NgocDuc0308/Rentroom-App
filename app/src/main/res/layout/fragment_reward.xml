@@ -1,0 +1,552 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/textView8"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/margin_frame"
+        android:text="Ưu đãi độc quyền"
+        android:textColor="@color/text_color_big_bold"
+        android:textSize="@dimen/text_size_24sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/size_10dp"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView8">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="@dimen/margin_frame">
+
+            <LinearLayout
+                android:id="@+id/lnRewardInformation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="120dp"
+                    android:orientation="horizontal"
+                    android:paddingLeft="@dimen/size_10dp"
+                    android:paddingRight="@dimen/size_10dp"
+                    android:weightSum="3">
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/cvCoupons"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:backgroundTint="@color/white"
+                        app:cardCornerRadius="@dimen/radius_size_item_12dp"
+                        app:cardElevation="@dimen/size_5dp"
+                        app:cardUseCompatPadding="true">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:orientation="vertical"
+                            android:paddingTop="@dimen/size_3dp">
+
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:id="@+id/imageView51"
+                                android:layout_width="match_parent"
+                                android:layout_height="@dimen/size_25dp"
+                                android:layout_gravity="center"
+                                android:layout_marginTop="@dimen/size_10dp"
+                                android:layout_marginBottom="@dimen/size_10dp"
+                                android:paddingTop="@dimen/size_3dp"
+                                app:srcCompat="@drawable/ic_coupon" />
+
+                            <TextView
+                                android:id="@+id/tvNumCoupons"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:gravity="center"
+                                android:textColor="@color/text_normal_color"
+                                android:textSize="@dimen/text_size_normal" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:gravity="center"
+                                android:text="Ưu đãi"
+                                android:textColor="@color/text_normal_color"
+                                android:textSize="@dimen/text_size_normal" />
+
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1">
+
+                        <androidx.cardview.widget.CardView
+                            android:id="@+id/cvPoint"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:backgroundTint="@color/white"
+                            app:cardCornerRadius="@dimen/radius_size_item_12dp"
+                            app:cardElevation="@dimen/size_5dp"
+                            app:cardUseCompatPadding="true">
+
+                            <LinearLayout
+                                android:id="@+id/lnReward"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:orientation="vertical"
+                                android:paddingTop="@dimen/size_3dp">
+
+                                <androidx.appcompat.widget.AppCompatImageView
+                                    android:id="@+id/imageView5"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="@dimen/size_25dp"
+                                    android:layout_gravity="center"
+                                    android:layout_marginTop="@dimen/size_10dp"
+                                    android:layout_marginBottom="@dimen/size_10dp"
+                                    android:paddingTop="@dimen/size_3dp"
+                                    app:srcCompat="@drawable/ic_points" />
+
+                                <TextView
+                                    android:id="@+id/tvNumPoints"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center"
+                                    android:textColor="@color/text_normal_color"
+                                    android:textSize="@dimen/text_size_normal" />
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center"
+                                    android:text="Xu"
+                                    android:textColor="@color/text_normal_color"
+                                    android:textSize="@dimen/text_size_normal" />
+
+                            </LinearLayout>
+                        </androidx.cardview.widget.CardView>
+
+                        <com.google.android.material.card.MaterialCardView
+                            android:id="@+id/cvNewPoint"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:visibility="gone"
+                            app:cardBackgroundColor="@color/semantic_blue"
+                            app:cardCornerRadius="@dimen/size_10dp"
+                            app:cardElevation="@dimen/size_5dp"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="@+id/cvPoint">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginLeft="@dimen/size_8dp"
+                                android:layout_marginTop="@dimen/size_3dp"
+                                android:layout_marginRight="@dimen/size_8dp"
+                                android:layout_marginBottom="@dimen/size_3dp"
+                                android:includeFontPadding="false"
+                                android:textColor="@color/white"
+                                android:textSize="@dimen/size_10dp" />
+                        </com.google.android.material.card.MaterialCardView>
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/cvStamps"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:backgroundTint="@color/white"
+                        android:foreground="?attr/selectableItemBackgroundBorderless"
+                        app:cardCornerRadius="@dimen/radius_size_item_12dp"
+                        app:cardElevation="@dimen/size_5dp"
+                        app:cardUseCompatPadding="true">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:orientation="vertical"
+                            android:paddingTop="@dimen/size_3dp">
+
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:id="@+id/imageView52"
+                                android:layout_width="match_parent"
+                                android:layout_height="@dimen/size_31dp"
+                                android:layout_marginTop="@dimen/size_6dp"
+                                android:layout_marginBottom="@dimen/size_6dp"
+                                app:srcCompat="@drawable/ic_stamp" />
+
+                            <TextView
+                                android:id="@+id/tvNumStamps"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:gravity="center"
+                                android:textColor="@color/text_normal_color"
+                                android:textSize="@dimen/text_size_normal" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:gravity="center"
+                                android:text="Tem"
+                                android:textColor="@color/text_normal_color"
+                                android:textSize="@dimen/text_size_normal" />
+
+
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+                </LinearLayout>
+
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cvReferral"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/margin_frame"
+                    android:layout_marginTop="@dimen/size_16dp"
+                    android:layout_marginRight="@dimen/margin_frame"
+                    app:cardBackgroundColor="@color/color_primary_10"
+                    app:cardCornerRadius="@dimen/size_12dp"
+                    app:cardElevation="0dp"
+                    app:cardUseCompatPadding="false">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/size_20dp"
+                            android:layout_marginTop="12dp"
+                            android:layout_marginEnd="4dp"
+                            android:layout_marginBottom="12dp"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tvTitleReferral"
+                                android:text="@string/receive_gift_30"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content" />
+
+                            <TextView
+                                android:id="@+id/tvContentReferral"
+                                android:layout_width="wrap_content"
+                                android:text="@string/invite_friend"
+                                android:layout_height="wrap_content"
+                                android:textSize="@dimen/text_size_10sp"
+                                android:textColor="@color/content_text_sub_02" />
+
+                            <androidx.appcompat.widget.AppCompatButton
+                                android:id="@+id/btnReferral"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:background="@drawable/bg_border_gray_10rd"
+                                android:backgroundTint="#fd6500"
+                                android:paddingHorizontal="@dimen/size_10dp"
+                                android:text="@string/receive_gift"
+                                android:textColor="@color/white"
+                                android:textSize="@dimen/text_size_15sp"
+                               />
+                        </LinearLayout>
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="bottom"
+                            app:srcCompat="@drawable/img_banner_referral" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/viewSuggestRegisterAccount"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/margin_frame"
+                    android:layout_marginTop="@dimen/size_16dp"
+                    android:layout_marginRight="@dimen/margin_frame"
+                    android:background="@drawable/background_angular_gradient"
+                    android:padding="@dimen/size_10dp">
+
+                    <TextView
+                        android:id="@+id/tvTitleRegisterSuggestion"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Đăng ký tài khoản &amp; nhận các quyền lợi"
+                        android:textStyle="bold"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintHorizontal_bias="0"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:id="@+id/ivGift"
+                        android:layout_width="@dimen/size_14dp"
+                        android:layout_height="@dimen/size_14dp"
+                        android:layout_marginTop="@dimen/size_13dp"
+                        android:background="@drawable/ic_gift"
+                        android:backgroundTint="@color/content_icon_display"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/tvTitleRegisterSuggestion" />
+
+                    <TextView
+                        android:id="@+id/tvGift"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/size_8dp"
+                        android:text="Nhận và sử dụng ưu đãi từ RentRoom và đối tác"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintHorizontal_bias="0"
+                        app:layout_constraintStart_toEndOf="@+id/ivGift"
+                        app:layout_constraintTop_toTopOf="@+id/ivGift" />
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:id="@+id/ivCoin"
+                        android:layout_width="@dimen/size_14dp"
+                        android:layout_height="@dimen/size_14dp"
+                        android:layout_marginTop="@dimen/size_13dp"
+                        android:background="@drawable/ic_joy_coin"
+                        android:backgroundTint="@color/content_icon_display"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/tvGift" />
+
+                    <TextView
+                        android:id="@+id/tvContentCoin"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/size_8dp"
+                        android:text="Tích luỹ xu và tham gia chương trình để đổi những ưu đãi hấp dẫn"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintHorizontal_bias="0"
+                        app:layout_constraintStart_toEndOf="@+id/ivCoin"
+                        app:layout_constraintTop_toTopOf="@+id/ivCoin" />
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:id="@+id/ivGiftCard"
+                        android:layout_width="@dimen/size_14dp"
+                        android:layout_height="@dimen/size_14dp"
+                        android:layout_marginTop="@dimen/size_13dp"
+                        android:background="@drawable/ic_gift_card"
+                        android:backgroundTint="@color/content_icon_display"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/tvContentCoin" />
+
+                    <TextView
+                        android:id="@+id/tvContentGiftCard"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/size_8dp"
+                        android:text="Nhận ngay coupon giảm giá 55% cho người dùng mới"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintHorizontal_bias="0"
+                        app:layout_constraintStart_toEndOf="@+id/ivGiftCard"
+                        app:layout_constraintTop_toTopOf="@+id/ivGiftCard" />
+
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:id="@+id/btSignUp"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/size_20dp"
+                        android:background="@drawable/bg_border_gray_10rd"
+                        android:backgroundTint="#fd6500"
+                        android:text="Đăng ký &amp; nhận ưu đãi"
+                        android:textColor="@color/white"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/tvContentGiftCard" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </LinearLayout>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cvPromotion"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/size_50dp"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="@color/white"
+                android:paddingTop="@dimen/size_10dp"
+                android:paddingBottom="@dimen/size_10dp"
+                app:cardElevation="0dp">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginLeft="@dimen/margin_frame"
+                    android:layout_marginRight="@dimen/margin_frame"
+                    android:orientation="vertical">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:id="@+id/imageView61"
+                        android:layout_width="@dimen/size_30dp"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:srcCompat="@drawable/ic_promotion" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/size_15dp"
+                        android:layout_marginRight="@dimen/size_15dp"
+                        android:text="Chương trình"
+                        android:textColor="@color/color_charcoal"
+                        android:textSize="@dimen/text_size_normal"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toStartOf="@+id/imageView71"
+                        app:layout_constraintStart_toEndOf="@+id/imageView61"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:id="@+id/imageView71"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintVertical_bias="0.545"
+                        app:srcCompat="@drawable/ic_grey_next" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.cardview.widget.CardView>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0.5dp"
+                android:layout_marginLeft="@dimen/margin_frame"
+                android:layout_marginRight="@dimen/margin_frame"
+                android:background="@color/color_line" />
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cvEvent"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/size_50dp"
+                android:alpha="0.5"
+                android:backgroundTint="@color/white"
+                android:foreground="?attr/selectableItemBackgroundBorderless"
+                android:paddingTop="@dimen/size_10dp"
+                android:paddingBottom="@dimen/size_10dp"
+                app:cardElevation="0dp">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginLeft="@dimen/margin_frame"
+                    android:layout_marginRight="@dimen/margin_frame"
+                    android:orientation="vertical">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:id="@+id/imageView612"
+                        android:layout_width="@dimen/size_30dp"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:srcCompat="@drawable/ic_event" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/size_15dp"
+                        android:layout_marginRight="@dimen/size_15dp"
+                        android:text="Sự kiện "
+                        android:textColor="@color/color_charcoal"
+                        android:textSize="@dimen/text_size_normal"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toStartOf="@+id/imageView721"
+                        app:layout_constraintStart_toEndOf="@+id/imageView612"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:id="@+id/imageView721"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:srcCompat="@drawable/ic_grey_next" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.cardview.widget.CardView>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0.5dp"
+                android:layout_marginLeft="@dimen/margin_frame"
+                android:layout_marginRight="@dimen/margin_frame"
+                android:background="@color/color_line" />
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cvRewardProgram"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/size_50dp"
+                android:alpha="0.5"
+                android:backgroundTint="@color/white"
+                android:foreground="?attr/selectableItemBackgroundBorderless"
+                android:paddingTop="@dimen/size_10dp"
+                android:paddingBottom="@dimen/size_10dp"
+                app:cardElevation="0dp">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginLeft="@dimen/margin_frame"
+                    android:layout_marginRight="@dimen/margin_frame"
+                    android:orientation="vertical">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:id="@+id/imageView6"
+                        android:layout_width="@dimen/size_30dp"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:srcCompat="@drawable/ic_reward" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/size_15dp"
+                        android:layout_marginRight="@dimen/size_15dp"
+                        android:text="Game hot nhận thưởng"
+                        android:textColor="@color/color_charcoal"
+                        android:textSize="@dimen/text_size_normal"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toStartOf="@+id/imageView7"
+                        app:layout_constraintStart_toEndOf="@+id/imageView6"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:id="@+id/imageView7"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:srcCompat="@drawable/ic_grey_next" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

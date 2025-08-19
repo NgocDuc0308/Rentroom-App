@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="@dimen/size_20dp">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cvImg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="@dimen/size_10dp">
+
+        <ImageView
+            android:id="@+id/imgRoom"
+            android:layout_width="@dimen/size_90dp"
+            android:layout_height="120dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/canho" />
+
+    </androidx.cardview.widget.CardView>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/size_20dp"
+        android:layout_toEndOf="@id/cvImg"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvNameHotel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CHO THUÊ CĂN HỘ 2PN NỘI THẤT SIÊU VIP GIÁ TỐT"
+            android:textAllCaps="true"
+            android:textSize="@dimen/text_size_12sp"
+            android:textStyle="bold" />
+
+
+        <TextView
+            android:id="@+id/tvMoneyMonth"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/size_50dp"
+            android:text="25 triệu/tháng" />
+
+        <TextView
+            android:id="@+id/tvMoney"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/m3_sys_elevation_level5"
+            android:text="333.000đ/ngày"
+            android:textStyle="bold" />
+
+
+    </LinearLayout>
+</RelativeLayout>

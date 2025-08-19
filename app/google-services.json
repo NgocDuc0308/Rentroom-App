@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1051932421009",
+    "project_id": "rent-room-4d4ab",
+    "storage_bucket": "rent-room-4d4ab.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1051932421009:android:9372a5267a571476fdc830",
+        "android_client_info": {
+          "package_name": "com.example.rentroom"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaj9PdJb39-2yctygbUySlfakAWMhcENA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.RentRoom"
+        tools:targetApi="31">
+        <activity
+            android:name=".HomePage.AddRewardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activity.DateActivity"
+            android:exported="true"></activity>
+        <activity
+            android:name=".Activity.Admin.ManageRoomActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HomePage.InfoRoomActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activity.SearchActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activity.Admin.RewardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activity.Admin.ManageOrderAdminActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activity.Admin.ManageAccountActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activity.PaymentActivity"
+            android:exported="true" />
+        <activity
+            android:name=".Activity.ManageOrderActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HomePage.DetailActivity"
+            android:exported="true" />
+        <activity
+            android:name=".HomePage.Update"
+            android:exported="true" />
+        <activity
+            android:name=".Register.RegisterActivity"
+            android:exported="true" />
+        <activity
+            android:name=".Login.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.RentRoom">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".Login.LoginActivity"
+            android:exported="true" />
+        <activity
+            android:name=".HomePage.MainActivity"
+            android:exported="true" />
+    </application>
+
+</manifest>

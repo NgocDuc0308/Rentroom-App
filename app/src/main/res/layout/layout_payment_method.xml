@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:id="@+id/rlZalo"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/size_50dp"
+        android:gravity="center_vertical"
+        android:padding="@dimen/size_5dp"
+        android:paddingStart="@dimen/size_20dp">
+
+        <ImageView
+            android:id="@+id/imgZalo"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:src="@drawable/ic_zalo_pay" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginStart="@dimen/size_20dp"
+            android:layout_toEndOf="@+id/imgZalo"
+            android:gravity="center_vertical"
+            android:text="Ví ZaloPay"
+            android:textColor="@color/black"
+            android:textSize="@dimen/text_size_15sp" />
+
+
+    </RelativeLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="@color/color_background_gray" />
+
+    <RelativeLayout
+        android:id="@+id/rlMomo"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/size_50dp"
+        android:gravity="center_vertical"
+        android:padding="@dimen/size_5dp"
+        android:paddingStart="@dimen/size_20dp">
+
+        <ImageView
+            android:id="@+id/imgMomo"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:src="@drawable/ic_momo_off" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginStart="@dimen/size_20dp"
+            android:layout_toEndOf="@+id/imgMomo"
+            android:gravity="center_vertical"
+            android:text="Ví Momo"
+            android:textColor="@color/black"
+            android:textSize="@dimen/text_size_15sp" />
+
+
+    </RelativeLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="@color/color_background_gray" />
+
+    <RelativeLayout
+        android:id="@+id/rlCredit"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/size_50dp"
+        android:gravity="center_vertical"
+        android:padding="@dimen/size_5dp"
+        android:paddingStart="@dimen/size_20dp">
+
+        <ImageView
+            android:id="@+id/imgCredit"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:src="@drawable/ic_zalo_pay" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginStart="@dimen/size_20dp"
+            android:layout_toEndOf="@+id/imgCredit"
+            android:gravity="center_vertical"
+            android:text="Thẻ Credit"
+            android:textColor="@color/black"
+            android:textSize="@dimen/text_size_15sp" />
+
+
+    </RelativeLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="@color/color_background_gray" />
+
+    <RelativeLayout
+        android:id="@+id/rlATM"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/size_50dp"
+        android:gravity="center_vertical"
+        android:padding="@dimen/size_5dp"
+        android:paddingStart="@dimen/size_20dp">
+
+        <ImageView
+            android:id="@+id/imgATM"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:src="@drawable/ic_atm_on" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginStart="@dimen/size_20dp"
+            android:layout_toEndOf="@+id/imgATM"
+            android:gravity="center_vertical"
+            android:text="Thẻ ATM"
+            android:textColor="@color/black"
+            android:textSize="@dimen/text_size_15sp" />
+
+
+    </RelativeLayout>
+</LinearLayout>
